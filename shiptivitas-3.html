@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Shiptivitas module 3 — daily users and status changes</title>
+<style>
+  body { font-family: Georgia, "Iowan Old Style", serif; color: #18181b; background: #fff; margin: 0; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 28px; font-weight: 600; letter-spacing: -0.02em; margin: 0 0 8px; }
+  h2 { font-size: 20px; font-weight: 600; margin: 36px 0 8px; }
+  h3 { font-size: 16px; font-weight: 600; margin: 22px 0 6px; }
+  p, li { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 15px; line-height: 1.5; }
+  .lead { font-size: 17px; }
+  .note { color: #3f3f46; font-size: 13px; }
+  .stats { display: flex; gap: 16px; flex-wrap: wrap; margin: 16px 0 8px; }
+  .stat { border: 1px solid #e4e4e7; padding: 12px 14px; min-width: 160px; }
+  .stat b { display: block; font-size: 26px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  .stat span { color: #3f3f46; font-size: 13px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  figure { margin: 12px 0; }
+  pre { background: #f4f4f5; padding: 16px; overflow: auto; font-size: 12.5px; line-height: 1.45; }
+  ul { margin: 6px 0 0; padding-left: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Daily users before and after the Kanban board</h1>
+  <p class="lead">Average daily users rose from 5.63 in the 30 days before 2 Jun 2018 to 12.17 in the 30 days after, then settled near 10 to 12.</p>
+  <div class="stats">
+    <div class="stat"><b>3.35</b><span>Average daily users before launch<br>3 Feb–1 Jun 2018, 119 days</span></div>
+    <div class="stat"><b>11.79</b><span>Average daily users after launch<br>2 Jun 2018–1 Feb 2019, 245 days</span></div>
+    <div class="stat"><b>12.17</b><span>Average in the 30 days after launch</span></div>
+  </div>
+  <figure>
+    <svg viewBox="0 0 860 360" role="img" aria-label="Average daily users by week, February 2018 to February 2019">
+  <line x1="56" y1="308.0" x2="840" y2="308.0" stroke="#e4e4e7"/><text x="48" y="312.0" text-anchor="end" font-size="11" fill="#52525b">0</text><line x1="56" y1="238.0" x2="840" y2="238.0" stroke="#e4e4e7"/><text x="48" y="242.0" text-anchor="end" font-size="11" fill="#52525b">4</text><line x1="56" y1="168.0" x2="840" y2="168.0" stroke="#e4e4e7"/><text x="48" y="172.0" text-anchor="end" font-size="11" fill="#52525b">8</text><line x1="56" y1="98.0" x2="840" y2="98.0" stroke="#e4e4e7"/><text x="48" y="102.0" text-anchor="end" font-size="11" fill="#52525b">12</text><line x1="56" y1="28.0" x2="840" y2="28.0" stroke="#e4e4e7"/><text x="48" y="32.0" text-anchor="end" font-size="11" fill="#52525b">16</text>
+  <line x1="323.1" y1="28" x2="323.1" y2="308" stroke="#b45309" stroke-dasharray="4 3"/>
+  <text x="329.1" y="42" font-size="11" fill="#b45309">Board live 2 Jun</text>
+  <line x1="56" y1="249.4" x2="840" y2="249.4" stroke="#71717a" stroke-dasharray="3 3"/>
+  <line x1="56" y1="101.7" x2="840" y2="101.7" stroke="#1d4ed8" stroke-dasharray="3 3"/>
+  <text x="840" y="243.4" text-anchor="end" font-size="11" fill="#3f3f46">Before avg 3.35</text>
+  <text x="840" y="95.7" text-anchor="end" font-size="11" fill="#1d4ed8">After avg 11.79</text>
+  <polyline fill="none" stroke="#1d4ed8" stroke-width="2" points="56.0,299.2 71.1,295.6 86.2,292.9 101.2,285.4 116.3,260.6 131.4,253.0 146.5,235.5 161.5,240.5 176.6,260.6 191.7,255.5 206.8,267.9 221.8,263.0 236.9,240.5 252.0,245.5 267.1,235.5 282.2,190.6 297.2,200.5 312.3,158.0 327.4,115.5 342.5,108.0 357.5,50.6 372.6,105.5 387.7,90.5 402.8,63.0 417.8,85.6 432.9,103.1 448.0,68.1 463.1,83.0 478.2,80.5 493.2,73.0 508.3,95.5 523.4,100.5 538.5,103.1 553.5,90.5 568.6,110.4 583.7,105.5 598.8,120.6 613.8,123.0 628.9,150.5 644.0,92.9 659.1,65.5 674.2,108.0 689.2,98.0 704.3,75.4 719.4,125.5 734.5,120.6 749.5,115.5 764.6,92.9 779.7,120.6 794.8,127.9 809.8,133.0 824.9,130.5 840.0,136.5"/>
+  <text x="56.0" y="342" text-anchor="middle" font-size="11" fill="#52525b">Jan</text><text x="71.1" y="342" text-anchor="middle" font-size="11" fill="#52525b">Feb</text><text x="131.4" y="342" text-anchor="middle" font-size="11" fill="#52525b">Mar</text><text x="191.7" y="342" text-anchor="middle" font-size="11" fill="#52525b">Apr</text><text x="267.1" y="342" text-anchor="middle" font-size="11" fill="#52525b">May</text><text x="327.4" y="342" text-anchor="middle" font-size="11" fill="#52525b">Jun</text><text x="387.7" y="342" text-anchor="middle" font-size="11" fill="#52525b">Jul</text><text x="448.0" y="342" text-anchor="middle" font-size="11" fill="#52525b">Aug</text><text x="508.3" y="342" text-anchor="middle" font-size="11" fill="#52525b">Sep</text><text x="568.6" y="342" text-anchor="middle" font-size="11" fill="#52525b">Oct</text><text x="659.1" y="342" text-anchor="middle" font-size="11" fill="#52525b">Nov</text><text x="719.4" y="342" text-anchor="middle" font-size="11" fill="#52525b">Dec</text><text x="794.8" y="342" text-anchor="middle" font-size="11" fill="#52525b">Jan</text>
+  <text x="56" y="356" font-size="11" fill="#52525b">Week starting</text>
+  <text x="16" y="168.0" font-size="11" fill="#52525b" transform="rotate(-90 16,168.0)">Average daily users</text>
+</svg>
+    <figcaption class="note">Each point is the mean of distinct daily logins that week. Days with no logins count as zero. The week of 29 Jan covers 3–4 Feb only, and the week of 28 Jan 2019 covers 28 Jan–1 Feb. Source: login_history.</figcaption>
+  </figure>
+
+  <h2>Status changes by card</h2>
+  <figure>
+    <svg viewBox="0 0 640 300" role="img" aria-label="Number of cards by how many times their status changed">
+  <line x1="48" y1="260.0" x2="624" y2="260.0" stroke="#e4e4e7"/><text x="40" y="264.0" text-anchor="end" font-size="11" fill="#52525b">0</text><line x1="48" y1="199.0" x2="624" y2="199.0" stroke="#e4e4e7"/><text x="40" y="203.0" text-anchor="end" font-size="11" fill="#52525b">25</text><line x1="48" y1="138.0" x2="624" y2="138.0" stroke="#e4e4e7"/><text x="40" y="142.0" text-anchor="end" font-size="11" fill="#52525b">50</text><line x1="48" y1="77.0" x2="624" y2="77.0" stroke="#e4e4e7"/><text x="40" y="81.0" text-anchor="end" font-size="11" fill="#52525b">75</text><line x1="48" y1="16.0" x2="624" y2="16.0" stroke="#e4e4e7"/><text x="40" y="20.0" text-anchor="end" font-size="11" fill="#52525b">100</text><rect x="66.0" y="167.3" width="75.0" height="92.7" fill="#1d4ed8"/><text x="103.5" y="161.3" text-anchor="middle" font-size="12" fill="#18181b">38</text><text x="103.5" y="280.0" text-anchor="middle" font-size="12" fill="#3f3f46">0</text><rect x="159.0" y="130.7" width="75.0" height="129.3" fill="#1d4ed8"/><text x="196.5" y="124.7" text-anchor="middle" font-size="12" fill="#18181b">53</text><text x="196.5" y="280.0" text-anchor="middle" font-size="12" fill="#3f3f46">1</text><rect x="252.0" y="16.0" width="75.0" height="244.0" fill="#1d4ed8"/><text x="289.5" y="10.0" text-anchor="middle" font-size="12" fill="#18181b">100</text><text x="289.5" y="280.0" text-anchor="middle" font-size="12" fill="#3f3f46">2</text><rect x="345.0" y="250.2" width="75.0" height="9.8" fill="#1d4ed8"/><text x="382.5" y="244.2" text-anchor="middle" font-size="12" fill="#18181b">4</text><text x="382.5" y="280.0" text-anchor="middle" font-size="12" fill="#3f3f46">3</text><rect x="438.0" y="250.2" width="75.0" height="9.8" fill="#1d4ed8"/><text x="475.5" y="244.2" text-anchor="middle" font-size="12" fill="#18181b">4</text><text x="475.5" y="280.0" text-anchor="middle" font-size="12" fill="#3f3f46">4</text><rect x="531.0" y="257.6" width="75.0" height="2.4" fill="#1d4ed8"/><text x="568.5" y="251.6" text-anchor="middle" font-size="12" fill="#18181b">1</text><text x="568.5" y="280.0" text-anchor="middle" font-size="12" fill="#3f3f46">5</text>
+  <text x="336.0" y="296" text-anchor="middle" font-size="11" fill="#52525b">Status changes per card</text>
+  <text x="14" y="138.0" font-size="11" fill="#52525b" transform="rotate(-90 14,138.0)">Cards</text>
+</svg>
+    <figcaption class="note">286 status changes across 200 cards. The row that creates a card in backlog is not counted. 38 cards never changed status and are still in backlog. 100 cards changed status exactly twice. Source: card_change_history, 2 Jun 2018–1 Feb 2019.</figcaption>
+  </figure>
+
+  <h2>Three ideas</h2>
+
+  <h3>1. Needs a move</h3>
+  <ul>
+    <li><b>Hypothesis.</b> Cards that never change lane give people no reason to reopen the board. A daily queue of the 38 untouched backlog cards will create a repeat visit.</li>
+    <li><b>Expected impact.</b> Those cards are 19% of the board and produced none of the 286 status changes. The median user was active on 20 of the 245 days after launch. A short queue gives the 16 users with five or fewer active days a reason to return.</li>
+    <li><b>What the feature is.</b> A list at the top of Backlog for cards with no status change since they were created, oldest first, with one action that moves the card to In Progress.</li>
+  </ul>
+
+  <h3>2. Dated next step</h3>
+  <ul>
+    <li><b>Hypothesis.</b> Most cards move twice and then stop, and the first move takes 66 days on average. A follow-up date at the moment of a lane change brings the assignee back on that date.</li>
+    <li><b>Expected impact.</b> 100 cards followed the two-step path and then went quiet. Daily users stepped up at launch and then drifted from about 14 in June toward 10 by late January. A dated next step gives that flat stretch a reason to climb.</li>
+    <li><b>What the feature is.</b> On every lane change, the mover sets a next action and a date. On that date the card is pinned to the top of its lane.</li>
+  </ul>
+
+  <h3>3. Since you were last here</h3>
+  <ul>
+    <li><b>Hypothesis.</b> Activity is concentrated. The top 10 users produce 30% of active user-days after launch, while 99 people logged in at least once. A note of lane changes since the last login brings the quieter users back.</li>
+    <li><b>Expected impact.</b> A typical day has 11.79 of those 99 users. Moving the median user from 20 active days to 30 over a span like this one would add about half again as many active days from everyone outside that top 10.</li>
+    <li><b>What the feature is.</b> A Monday note listing cards that changed lane since that person last logged in, opening the board on those cards.</li>
+  </ul>
+
+  <h2>SQL queries</h2>
+  <p class="note">These are the queries in answer.sql. Run them against shiptivity.db.</p>
+  <pre>-- Kanban board released 2018-06-02.
+-- Daily active user = distinct user_id in login_history on that calendar day.
+-- Days with no logins count as 0, so the before/after figure is an average
+-- across every day in the period, not only days when someone logged in.
+
+-- PART 1: Daily users, and the average daily users before and after the feature change
+
+WITH RECURSIVE bounds AS (
+  SELECT date(MIN(login_timestamp), &#x27;unixepoch&#x27;) AS start_day,
+         date(MAX(login_timestamp), &#x27;unixepoch&#x27;) AS end_day
+  FROM login_history
+),
+calendar AS (
+  SELECT start_day AS day, end_day FROM bounds
+  UNION ALL
+  SELECT date(day, &#x27;+1 day&#x27;), end_day
+  FROM calendar
+  WHERE day &lt; end_day
+),
+daily_users AS (
+  SELECT date(login_timestamp, &#x27;unixepoch&#x27;) AS day,
+         COUNT(DISTINCT user_id) AS daily_users
+  FROM login_history
+  GROUP BY date(login_timestamp, &#x27;unixepoch&#x27;)
+),
+series AS (
+  SELECT c.day,
+         COALESCE(d.daily_users, 0) AS daily_users,
+         CASE
+           WHEN c.day &lt; &#x27;2018-06-02&#x27; THEN &#x27;before&#x27;
+           ELSE &#x27;after&#x27;
+         END AS period
+  FROM calendar c
+  LEFT JOIN daily_users d ON d.day = c.day
+)
+SELECT day,
+       daily_users,
+       period,
+       ROUND(AVG(daily_users) OVER (PARTITION BY period), 2) AS period_avg_daily_users
+FROM series
+ORDER BY day;
+
+
+-- PART 2: Number of status changes by card
+-- The first history row for each card has an empty oldStatus. That row creates
+-- the card in backlog, so it is not counted as a status change.
+
+SELECT c.id AS card_id,
+       c.name AS card_name,
+       c.status AS current_status,
+       COUNT(h.id) AS status_changes
+FROM card c
+LEFT JOIN card_change_history h
+  ON h.cardID = c.id
+ AND h.oldStatus IS NOT NULL
+ AND h.oldStatus != &#x27;&#x27;
+ AND h.oldStatus != h.newStatus
+GROUP BY c.id, c.name, c.status
+ORDER BY status_changes DESC, c.name;
+</pre>
+</main>
+</body>
+</html>
